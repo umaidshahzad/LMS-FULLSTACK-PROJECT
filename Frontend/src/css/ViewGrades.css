@@ -1,0 +1,148 @@
+.view-grades-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.view-grades-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.view-grades-header h1 {
+  font-size: 2.5rem;
+  color: #1f2937;
+  margin-bottom: 10px;
+}
+
+.view-grades-header p {
+  color: #6b7280;
+  font-size: 1.1rem;
+}
+
+.student-info-card {
+  background: white;
+  border-radius: 10px;
+  padding: 25px;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.student-info-card h2 {
+  margin-bottom: 20px;
+  color: #1f2937;
+  font-size: 1.5rem;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.info-label {
+  font-size: 0.9rem;
+  color: #6b7280;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.info-value {
+  font-size: 1.1rem;
+  color: #1f2937;
+  font-weight: 500;
+}
+
+.grades-results {
+  background: white;
+  border-radius: 10px;
+  padding: 25px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.results-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.results-title {
+  font-size: 1.5rem;
+  color: #1f2937;
+}
+
+.grades-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.grades-table th {
+  text-align: left;
+  padding: 15px;
+  background-color: #f9fafb;
+  color: #374151;
+  font-weight: 600;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.grades-table td {
+  padding: 15px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.grades-table tr:hover {
+  background-color: #f9fafb;
+}
+
+.grade-type {
+  padding: 5px 10px;
+  border-radius: 5px;
+  background-color: #e0e7ff;
+  color: #3730a3;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.grade-badge {
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.no-data {
+  text-align: center;
+  padding: 40px;
+  color: #6b7280;
+}
+
+.loading, .error-state {
+  text-align: center;
+  padding: 40px;
+  font-size: 1.1rem;
+}
+
+.error-state {
+  color: #dc2626;
+}
+
+.error-state button {
+  margin-top: 15px;
+  padding: 8px 20px;
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.error-state button:hover {
+  background-color: #2563eb;
+}

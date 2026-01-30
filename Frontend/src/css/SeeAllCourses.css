@@ -1,0 +1,133 @@
+/* SeeAllCourses.css */
+.courses-container {
+    padding: 40px;
+    background-color: #0f172a;
+    min-height: 100vh;
+}
+
+.courses-container h1 {
+    font-size: 2.5rem;
+    color: #f8fafc;
+    margin-bottom: 10px;
+}
+
+.loading {
+    color: #38bdf8;
+    text-align: center;
+    padding: 60px;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.empty {
+    color: #94a3b8;
+    text-align: center;
+    padding: 60px;
+    font-size: 1.1rem;
+    background-color: #020617;
+    border: 1px dashed #1e293b;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.courses-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 24px;
+    margin-top: 30px;
+}
+
+.course-card {
+    background-color: #020617;
+    border: 1px solid #1e293b;
+    border-radius: 12px;
+    padding: 24px;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+    box-shadow: 0 10px 25px rgba(56, 189, 248, 0.1);
+}
+
+.course-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #38bdf8, #3b82f6);
+}
+
+.course-code {
+    font-size: 0.9rem;
+    color: #38bdf8;
+    background-color: rgba(56, 189, 248, 0.1);
+    padding: 6px 12px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.course-card h3 {
+    color: #f8fafc;
+    font-size: 1.3rem;
+    margin-bottom: 16px;
+    min-height: 3.2rem;
+}
+
+.course-card p {
+    color: #cbd5f5;
+    margin: 12px 0;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.course-card strong {
+    color: #94a3b8;
+    font-weight: 600;
+    margin-right: 6px;
+}
+
+.instructor-info {
+    background-color: rgba(30, 41, 59, 0.5);
+    padding: 16px;
+    border-radius: 8px;
+    margin-top: 20px;
+    border-left: 3px solid #38bdf8;
+}
+
+.instructor-info p {
+    margin: 8px 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .courses-container {
+        padding: 20px;
+    }
+    
+    .courses-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .courses-container h1 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .course-card {
+        padding: 20px;
+    }
+    
+    .course-card h3 {
+        font-size: 1.2rem;
+    }
+}

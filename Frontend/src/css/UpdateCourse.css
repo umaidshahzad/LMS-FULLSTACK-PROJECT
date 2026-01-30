@@ -1,0 +1,152 @@
+/* UpdateCourse.css */
+.update-course-container {
+    padding: 40px;
+    background-color: #0f172a;
+    min-height: 100vh;
+}
+
+.update-course-header {
+    margin-bottom: 40px;
+}
+
+.update-course-header h1 {
+    font-size: 2.5rem;
+    color: #f8fafc;
+    margin-bottom: 8px;
+}
+
+.update-course-header p {
+    color: #94a3b8;
+    font-size: 1.1rem;
+}
+
+/* Form Container */
+.update-course-form {
+    max-width: 800px;
+    background-color: #020617;
+    padding: 40px;
+    border-radius: 12px;
+    border: 1px solid #1e293b;
+}
+
+.form-title {
+    font-size: 1.8rem;
+    color: #38bdf8;
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #1e293b;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-size: 0.95rem;
+    color: #cbd5f5;
+    margin-bottom: 8px;
+}
+
+.form-input {
+    padding: 12px 16px;
+    background-color: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 6px;
+    color: #f1f5f9;
+    font-size: 1rem;
+    width: 100%;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: #38bdf8;
+}
+
+textarea.form-input {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* Course Code Input */
+.course-code-input {
+    background-color: #1e293b;
+    font-weight: 600;
+    color: #38bdf8;
+}
+
+/* Form Actions */
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 16px;
+    margin-top: 40px;
+    padding-top: 30px;
+    border-top: 1px solid #1e293b;
+}
+
+.submit-btn {
+    padding: 14px 32px;
+    background-color: #1e40af;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: #2563eb;
+}
+
+.reset-btn {
+    padding: 14px 32px;
+    background-color: #374151;
+    color: #e5e7eb;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.reset-btn:hover {
+    background-color: #4b5563;
+}
+
+/* Loading State */
+.loading {
+    opacity: 0.7;
+    pointer-events: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .update-course-container {
+        padding: 20px;
+    }
+    
+    .update-course-form {
+        padding: 24px;
+    }
+    
+    .update-course-header h1 {
+        font-size: 2rem;
+    }
+    
+    .form-actions {
+        flex-direction: column;
+    }
+    
+    .submit-btn, .reset-btn {
+        width: 100%;
+    }
+}

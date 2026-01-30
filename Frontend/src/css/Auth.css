@@ -1,0 +1,90 @@
+.signin-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(120deg, #6b5b95, #feb236);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.signin-form {
+  background-color: #1f2937;
+  padding: 40px;
+  border-radius: 12px;
+  width: 350px;
+  color: #f9fafb;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.signin-form h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #facc15;
+}
+
+.signin-form label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+.signin-form input[type="email"],
+.signin-form input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  margin-bottom: 10px;
+  font-size: 1rem;
+}
+
+.signin-form input:focus {
+  outline: none;
+  box-shadow: 0 0 5px #facc15;
+}
+
+.role-selection {
+  margin: 15px 0;
+}
+
+.role-selection span {
+  font-weight: 600;
+}
+
+.role-selection label {
+  display: block;
+  margin-top: 5px;
+  font-weight: normal;
+  cursor: pointer;
+}
+
+.role-selection input[type="radio"] {
+  margin-right: 8px;
+}
+
+.signin-form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #facc15;
+  border: none;
+  border-radius: 8px;
+  margin-top: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.signin-form button:hover {
+  background-color: #eab308;
+}
+
+.error {
+  background-color: #dc2626;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  text-align: center;
+  color: white;
+  font-weight: bold;
+}
