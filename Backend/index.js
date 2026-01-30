@@ -17,10 +17,9 @@ app.use(cors({
 }));
 app.use("/api/v1/",routes);
 app.use(express.static(path.join(__dirname,"../Frontend/dist")));
-app.get("*",(req,res)=>{
-  res.sendFile(path.join(__dirname,"../Frontend/dist","index.html"));
-  
-})
+app.use((req, res) => {
+  res.sendFile(path.join(__dirname, "../Frontend/dist", "index.html"));
+});
 app.listen(PORT,()=>{
     console.log(`Server running on ${PORT}`);
 })
